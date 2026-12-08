@@ -1,0 +1,98 @@
+/* ==========================================
+   MNISA LOOKS KE - style.css
+   ========================================== */
+
+
+/* ---------- 1. BRAND COLORS ---------- */
+:root {
+  --red: #D91F26;
+  --black: #000000;
+  --white: #ffffff;
+  --line: #e2e2e2;
+}
+
+
+/* ---------- 2. PAGE BASICS ---------- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--black);
+  background: var(--white);
+}
+
+
+/* ---------- 3. ANNOUNCEMENT BAR (red) ---------- */
+.bar {
+  background: var(--red);
+  color: var(--white);
+  text-align: center;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+
+/* ---------- 4. HEADER ---------- */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--black);
+}
+
+.logo span {
+  color: var(--red);
+}
+
+nav a {
+  margin: 0 10px;
+  color: var(--black);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#cart {
+  background: var(--black);
+  color: var(--white);
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+/* ---------- 5. HERO (black) ---------- */
+.hero {
+  background: var(--black);
+  color: var(--white);
+  padding: 64px 20px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  margin: 0 0 12px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 0 0 24px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--white);
+  color: var(--black);
+  padding: 14px 28px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: bold;
+}
