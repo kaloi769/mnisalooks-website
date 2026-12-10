@@ -96,3 +96,32 @@ nav a {
   text-decoration: none;
   font-weight: bold;
 }
+/* ---------- 6. TRUST STRIP ---------- */
+.trust {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 28px 20px;
+}
+
+.trust-item {
+  border-left: 4px solid var(--red);
+  padding-left: 12px;
+}
+
+.trust-item strong {
+  display: block;
+  font-size: 17px;
+}
+
+.trust-item span {
+  color: #555555;
+  font-size: 14px;
+}
+
+/* On phones: stack the boxes in one column */
+@media (max-width: 760px) {
+  .trust {
+    grid-template-columns: 1fr;
+  }
+}
